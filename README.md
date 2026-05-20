@@ -24,10 +24,10 @@ cx init
 
 ```bash
 # Add the marketplace
-/plugin marketplace add jsvitolo/cortex-plugins
+claude plugin marketplace add jsvitolo/cortex-plugins
 
 # Install the plugin
-/plugin install cortex@cortex-plugins
+claude plugin install cortex@cortex-plugins
 ```
 
 ## What's Included
